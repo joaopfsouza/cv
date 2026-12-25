@@ -61,9 +61,14 @@ rendercv_output/
 uv tool install "rendercv[full]"   # uma vez
 uv run scripts/gerar_cv.py         # PT e EN, completa e reduzida, data de hoje
 uv run scripts/gerar_cv.py --lang PT --date 2026-10-13
+uv run scripts/gerar_cv.py --source cv_flavia_casimiro.yaml  # perfil independente em PT
+uv run scripts/gerar_cv.py --source cv_flavia_casimiro.yaml --theme classic --theme ember --theme engineeringclassic --theme engineeringresumes --theme harvard --theme ink --theme moderncv --theme opal --theme sb2nov
 ```
 
 O script define `settings.current_date` com a data da geração, grava em `rendercv_output/AAAAMMDD/` e copia a última versão para `rendercv_output/latest/`. Não use `rendercv render` direto para gerar versões oficiais, porque ele não segue esse padrão de pastas. Os arquivos antigos na raiz de `rendercv_output/` são de antes deste fluxo e ficam como estão.
+
+Para perfis de outras pessoas, `--source` gera apenas o YAML indicado em português, usando o mesmo padrão de pastas sem alterar as fontes ou saídas do João.
+Use `--theme` repetido com `--source` para gerar variantes de layout. No RenderCV 2.8, os temas padrão são `classic`, `ember`, `engineeringclassic`, `engineeringresumes`, `harvard`, `ink`, `moderncv`, `opal` e `sb2nov`. O nome do tema é incluído nos arquivos para manter os PDFs de comparação separados.
 
 Se o PDF falhar com `failed to download package ... packages.typst.org`, a rede está bloqueando o repositório de pacotes do Typst. Os pacotes `@preview/rendercv` e `@preview/fontawesome` podem ser copiados de https://github.com/typst/packages para `~/.cache/typst/packages/preview/`.
 

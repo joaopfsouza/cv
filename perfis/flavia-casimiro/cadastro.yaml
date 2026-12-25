@@ -1,0 +1,20 @@
+pessoa:
+  nome: Flávia Casimiro de Lima
+  slug: flavia-casimiro
+  objetivo: "Atuar como Assistente Administrativa, contribuindo também em atividades de Recursos Humanos, Departamento Pessoal, Faturamento e Back Office."
+
+arquivos:
+  curriculo: cv_flavia_casimiro.yaml
+  analise: analises/cv_flavia_casimiro.md
+
+status:
+  validacao_yaml: concluída
+  validacao_schema_rendercv: concluída
+  analise: concluída
+  vaga_especifica: null
+
+metadados:
+  local: "Itapecerica da Serra, SP"
+  telefone: "+55 (11) 99319-2025"
+  email: flavia.casilima@gmail.com
+  linkedin: "linkedin.com/in/flávia-casimiro"
