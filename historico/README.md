@@ -4,6 +4,7 @@
 
 | Data | Agente | Assunto | Registro |
 |---|---|---|---|
+| 2026-12-25 | orientador | Carta PT-BR para Analista DevOps Pleno na Vetta | [registro](2026-12-25_orientador_carta-vetta-analista-devops-pleno.md) |
 | 2026-12-16 | orientador | Engineering Resumes com ícone do LinkedIn | [registro](2026-12-16_orientador_engineeringresumes-linkedin-flavia.md) |
 | 2026-12-16 | orientador | Ajuste do display do LinkedIn de Flávia | [registro](2026-12-16_orientador_display-linkedin-flavia.md) |
 | 2026-12-16 | orientador | Comparação de temas RenderCV para Flávia | [registro](2026-12-16_orientador_layout-temas-flavia.md) |
